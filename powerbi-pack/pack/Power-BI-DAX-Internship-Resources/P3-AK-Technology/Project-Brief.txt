@@ -1,0 +1,10 @@
+Project 3 - AK Technology (I-II)
+================================
+
+REUSED original Skillzversity files (same instructor materials already hosted in the
+Business Intelligence with Power BI pack): Customers (5), Orders (700), Products (6),
+plus the original brief document. Follow that brief: dashboard title, sum of cost,
+sales, profit and quantity, sales by month, units sold by product, quantity ordered
+by each customer, slicers by quarter and year, plus your findings. Join Orders to
+Products on product name and to Customers on Customer ID; derive Sales = Units Sold
+x Revenue Per Product, Cost = Units Sold x Cost Per Product, Profit = Sales - Cost.

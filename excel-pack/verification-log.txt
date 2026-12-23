@@ -1,0 +1,27 @@
+folders=25 readme=True
+01-Bosh-Sales-Agency-Data-Cleanup | xlsx: Bosh-Sales-Agency-Data-Cleanup-Dataset.xlsx {'Raw Sales Data': 438} | brief: Bosh-Sales-Agency-Data-Cleanup-Project-Brief.docx 1507 bytes
+02-Customer-Contact-Details-Cleaning | xlsx: Customer-Contact-Details-Cleaning-Dataset.xlsx {'Raw Contacts': 362} | brief: Customer-Contact-Details-Cleaning-Project-Brief.docx 1471 bytes
+03-Friend-Request-Data-Cleaning | xlsx: Friend-Request-Data-Cleaning-Dataset.xlsx {'Friend Requests': 600} | brief: Friend-Request-Data-Cleaning-Project-Brief.docx 1419 bytes
+04-Dataset-Reconciliation | xlsx: Dataset-Reconciliation-Dataset.xlsx {'System A (Sales)': 300, 'System B (Accounts)': 298} | brief: Dataset-Reconciliation-Project-Brief.docx 1411 bytes
+05-Late-Submission-Analysis | xlsx: Late-Submission-Analysis-Dataset.xlsx {'Submissions': 480} | brief: Late-Submission-Analysis-Project-Brief.docx 1395 bytes
+06-Population-Nigerian-States | xlsx: Population-Nigerian-States-Dataset.xlsx {'Raw Extract (Text)': 37, 'State Population': 37} | brief: Population-Nigerian-States-Project-Brief.docx 1538 bytes
+07-Rocry-Shopping-Company-Sales | xlsx: Rocry-Shopping-Company-Dataset.xlsx {'Data': 11251} | brief: Rocry-Shopping-Company-Project-Brief.docx 20950 bytes
+08-Bank-Reconciliation | xlsx: Bank-Reconciliation-Dataset.xlsx {'Bank Statement': 220, 'Cash Book': 209} | brief: Bank-Reconciliation-Project-Brief.docx 1406 bytes
+09-Madox-Employee-Data-Adjustment | xlsx: Madox-Employee-Data-Adjustment-Dataset.xlsx {'Employee Records': 180} | brief: Madox-Employee-Data-Adjustment-Project-Brief.docx 1477 bytes
+10-Mini-Super-Store | xlsx: Mini-Super-Store-Dataset.xlsx {'Store Orders': 900} | brief: Mini-Super-Store-Project-Brief.docx 1384 bytes
+11-School-XYZ-Student-Performance | xlsx: School-XYZ-Student-Performance-Dataset.xlsx {'Student Scores': 240} | brief: School-XYZ-Student-Performance-Project-Brief.docx 1405 bytes
+12-Sales-Transaction-Analysis | xlsx: Sales-Transaction-Analysis-Dataset.xlsx {'Transactions': 1500} | brief: Sales-Transaction-Analysis-Project-Brief.docx 1397 bytes
+13-Supplier-Transaction-Template | xlsx: Supplier-Transaction-Template-Dataset.xlsx {'Sample Supplier Data': 160, 'Template (Blank)': 0} | brief: Supplier-Transaction-Template-Project-Brief.docx 1452 bytes
+14-Sales-Executive-Reporting | xlsx: Sales-Executive-Reporting-Dataset.xlsx {'Sales Records': 1100} | brief: Sales-Executive-Reporting-Project-Brief.docx 1398 bytes
+15-Kracks-Consultant-Infrastructure | xlsx: Kracks-Consultant-Infrastructure-Dataset.xlsx {'Projects': 260} | brief: Kracks-Consultant-Infrastructure-Project-Brief.docx 1466 bytes
+16-Quick-Job-Applicant-Cleaning | xlsx: Quick-Job-Applicant-Cleaning-Dataset.xlsx {'Raw Applicants': 415} | brief: Quick-Job-Applicant-Cleaning-Project-Brief.docx 1410 bytes
+17-McSmith-Candidate-Selection | xlsx: McSmith-Candidate-Selection-Dataset.xlsx {'Candidates': 220} | brief: McSmith-Candidate-Selection-Project-Brief.docx 1440 bytes
+18-UK-Excel-Assessment | xlsx: UK-Excel-Assessment-Dataset.xlsx {'UK Sales Data': 800} | brief: UK-Excel-Assessment-Project-Brief.docx 1518 bytes
+19-Kace-Communications-Mast-Code | xlsx: Kace-Communications-Mast-Code-Dataset.xlsx {'Support Tickets': 500} | brief: Kace-Communications-Mast-Code-Project-Brief.docx 1472 bytes
+20-Credit-Card-Spending-Habits-India | xlsx: Credit-Card-Spending-Habits-India-Dataset.xlsx {'Credit Card Transactions': 2500} | brief: Credit-Card-Spending-Habits-India-Project-Brief.docx 15447 bytes
+21-RushTech-Financials | xlsx: RushTech-Financials-Dataset.xlsx {'RushTech': 4212} | brief: RushTech-Financials-Project-Brief.docx 14427 bytes
+22-LayKon-Designs-Research-Institute | xlsx: LayKon-Designs-Research-Institute-Dataset.xlsx {'Client Projects': 320, 'Consumer Survey': 600} | brief: LayKon-Designs-Research-Institute-Project-Brief.docx 1447 bytes
+23-Flourish-Fish-Farms-Dashboard | xlsx: Flourish-Fish-Farms-Dashboard-Dataset.xlsx {'Fish Sales': 720} | brief: Flourish-Fish-Farms-Dashboard-Project-Brief.docx 1469 bytes
+24-Tunia-Technologies-Dashboard | xlsx: Tunia-Technologies-Dataset.xlsx {'Sales Record': 9994} | brief: Tunia-Technologies-Project-Brief.docx 23370 bytes
+25-GreenBrew-Financial-Analysis | xlsx: GreenBrew-Financial-Analysis-Dataset.xlsx {'Monthly Financials': 36} | brief: GreenBrew-Financial-Analysis-Project-Brief.docx 1450 bytes
+VERIFIED 25/25 folders: every xlsx opened, every brief present and valid docx

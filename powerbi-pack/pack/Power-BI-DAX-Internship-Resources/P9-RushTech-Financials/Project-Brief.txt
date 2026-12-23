@@ -1,0 +1,9 @@
+Project 9 - RushTech Financials (1-2)
+=====================================
+
+REUSED original Skillzversity data: parsed from the RushTech SQL dump already hosted
+in the SQL Internship pack (4,212 rows) into Excel/CSV for Power BI, with the
+original brief document included. Answer the brief in DAX instead of SQL: sum of
+amount overall, for Sales, Sales by scenario, by account, accounts except Sales,
+Sales by year / in 2020 / by month, Sales vs expenses by month, Sales by scenario
+as a percentage. Note the source column 'BusineesUnit' is spelled BusinessUnit here.

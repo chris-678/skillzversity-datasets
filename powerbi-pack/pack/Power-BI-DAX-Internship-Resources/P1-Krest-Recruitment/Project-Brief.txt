@@ -1,0 +1,9 @@
+Project 1 - Krest Recruitment (I-III)
+=====================================
+
+Krest Recruitment places candidates with client companies. Build a report showing:
+applications, interviews, offers and placements by month/quarter; placement rate
+(placements / applications) overall and by recruiter, role and source; total
+placement fees and average offered salary; time-to-place (PlacementDate -
+ApplicationDate) using DAX date functions; slicers for recruiter, role and client.
+Rebuilt synthetic dataset (600 candidates, 2023-2024); values may differ from video.

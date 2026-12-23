@@ -1,0 +1,7 @@
+Project 4 - Presh Technology (I-II)
+===================================
+
+Presh Technology sells tech products to individuals, businesses and government.
+Build a dashboard: total sales/profit/orders, sales trend by month, top 10 products
+and customers, sales by category, region and customer type, profit margin % measure,
+slicers for year/quarter/category. Rebuilt synthetic dataset (1,200 orders).

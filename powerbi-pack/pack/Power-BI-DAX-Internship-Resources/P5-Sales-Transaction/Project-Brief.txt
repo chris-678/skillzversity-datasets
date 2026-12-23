@@ -1,0 +1,6 @@
+Project 5 - Sales Transaction Data Analysis (1-2)
+=================================================
+
+Analyse 2,000 retail transactions (amounts in naira): revenue and transaction count
+by store, city, category and payment method; monthly trend; average transaction
+value; customer age/gender breakdown; top products. Rebuilt synthetic dataset.

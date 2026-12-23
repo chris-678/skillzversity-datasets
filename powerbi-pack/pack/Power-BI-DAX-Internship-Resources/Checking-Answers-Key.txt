@@ -1,0 +1,29 @@
+Checking Answers - Answer Key (lesson 6.25)
+=============================================
+Computed directly from 00-DAX-Core-Dataset FactOrders (3,000 orders, 2022-2024).
+If your DAX measure returns these values, your formula is correct. Values will
+differ from the original video because this dataset was rebuilt; method identical.
+
+TOTALS
+Total orders (COUNTROWS): 3,000
+Total quantity: 19,918
+Total Sales: 1,998,464.00
+Total Cost: 1,349,536.00
+Total Profit: 648,928.00
+Average order Sales: 666.15
+Distinct customers who ordered: 120
+Distinct products sold: 20
+
+BY YEAR (CALCULATE + year filter)
+2022: orders 1,021, Sales 674,515.20, Profit 218,173.20
+2023: orders 923, Sales 641,770.65, Profit 209,616.65
+2024: orders 1,056, Sales 682,178.15, Profit 221,138.15
+
+TIME INTELLIGENCE CHECKS (as at 31 Dec 2024)
+MTD Dec 2024 Sales: 58,015.90  (orders 86)
+QTD Q4 2024 Sales: 146,700.25
+YTD 2024 Sales: 682,178.15
+Q1 2024 Sales: 182,884.70
+Sales between 1 Jun and 31 Aug 2024 (DATESBETWEEN): 172,551.00
+Same period prior year check - Dec 2023 Sales: 50,735.00
+Sales in quarters not equal to Q1, 2024 (lesson 6.22): 499,293.45

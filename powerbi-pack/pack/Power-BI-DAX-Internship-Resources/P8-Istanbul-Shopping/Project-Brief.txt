@@ -1,0 +1,6 @@
+Project 8 - Shopping Analysis of Istanbul (1-3)
+===============================================
+
+Analyse 2,500 shopping transactions across six Istanbul malls (amounts in Turkish
+lira): spend by mall, category, gender and age group (create age bands with IF/SWITCH),
+payment method share, monthly trend, average basket. Rebuilt synthetic dataset.

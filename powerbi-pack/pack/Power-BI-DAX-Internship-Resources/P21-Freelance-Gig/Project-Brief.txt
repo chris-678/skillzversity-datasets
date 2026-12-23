@@ -1,0 +1,11 @@
+Project 21 - Freelance Gig (4 Projects)
+=======================================
+
+Four mini client datasets. All SYNTHETIC/approximate teaching data (World Data and
+population/GDP figures are approximate public values; Shark Tank Australia pitches are
+simulated, not real show data - investor names anonymised).
+1 Road Accident (800 records): accidents/casualties by state, severity, cause, weather, vehicle.
+2 Sales (1,000 orders): revenue by region/product/salesperson, monthly trend.
+3 Shark Tank Australia (160 pitches): deal rate, average ask/investment, equity, by industry/season/shark.
+4 World Data (30 countries): population vs GDP vs life expectancy, GDP per capita measure, by continent.
+For each: one-page dashboard + 3 written insights, as a freelancer would deliver.

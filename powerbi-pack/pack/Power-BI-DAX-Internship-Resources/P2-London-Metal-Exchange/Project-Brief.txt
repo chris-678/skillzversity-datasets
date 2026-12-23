@@ -1,0 +1,7 @@
+Project 2 - The London Metal Exchange (I-II)
+============================================
+
+SYNTHETIC DATA - realistic simulated prices, NOT actual London Metal Exchange data.
+Daily prices for six metals, Jan 2022-Dec 2024. Build measures for average close,
+highest/lowest close, daily change %, monthly/quarterly averages with time
+intelligence, and compare metals on one chart with a metal slicer.

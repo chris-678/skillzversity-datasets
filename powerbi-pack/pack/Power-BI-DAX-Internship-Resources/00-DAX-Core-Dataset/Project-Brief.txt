@@ -1,0 +1,17 @@
+00 - DAX Core Dataset (lessons 1.1 to 7.28)
+===========================================
+
+Use this star schema for the whole DAX teaching block: date functions (1.2-1.6),
+aggregates (2.7-2.8), logical functions (3.9-3.11), CALCULATE (6.19-6.22),
+time intelligence (6.23-6.25) and data modelling (7.26-7.28).
+
+Tables: FactOrders (3,000 orders, 2022-2024), DimCustomers (120), DimProducts
+(20 - the first products extend the AK Technologies range), DimCalendar
+(2022-01-01 to 2024-12-31, mark as date table). Relationships: FactOrders
+CustomerID/ProductID/OrderDate to the three dimensions.
+MessyOrders_CleaningPractice is deliberately messy (duplicates, mixed date and
+price formats, stray spaces, missing email domains) for lessons 4.12-5.18.
+Sales, Cost and Profit are pre-computed so you can check your DAX measures
+against them; rebuild them as measures as the lessons direct.
+Note: this dataset was rebuilt in Dec 2026. Values may differ from the video
+walkthroughs; the method is identical. See Checking-Answers-Key.txt.

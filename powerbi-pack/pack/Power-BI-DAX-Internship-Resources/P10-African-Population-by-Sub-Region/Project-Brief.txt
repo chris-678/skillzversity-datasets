@@ -1,0 +1,8 @@
+Project 10 - African Population by Sub-Region (1-3)
+===================================================
+
+Population by country and UN sub-region for 2000, 2010, 2020 and 2023.
+Figures are APPROXIMATE public UN World Population Prospects values (millions),
+rounded for teaching - verify against UN data before quoting externally.
+Report: population by sub-region and year, each sub-region's share of the total,
+growth 2000-2023 and CAGR by country/sub-region, top 10 countries, map visual.

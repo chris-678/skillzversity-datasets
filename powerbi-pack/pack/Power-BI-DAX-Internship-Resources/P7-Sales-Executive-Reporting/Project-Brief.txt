@@ -1,0 +1,7 @@
+Project 7 - Sales Data Executive Reporting (1-2)
+================================================
+
+Monthly sales by 20 executives across 5 regions (2023-2024), with a monthly target
+of 120,000 per executive-category row. Build an executive report: revenue vs target
+and attainment %, ranking executives (RANKX), region and category performance,
+quarterly/YTD time intelligence, new customers. Rebuilt synthetic dataset.

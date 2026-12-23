@@ -1,0 +1,8 @@
+Project 20 - Skibs Enterprise
+=============================
+
+Original brief REUSED from the SQL Internship pack (included); dataset generated to
+that brief (300 staff + salary table, join on EmployeeID). Answer in Power BI/DAX:
+sum of annual salary; full names extracted from email addresses; total employees;
+top 10 by salary; employees by department; email types (Zaha/Yahoo/Gmail/Hotmail)
+count and salary sum; staff count, average and sum of salary by region.

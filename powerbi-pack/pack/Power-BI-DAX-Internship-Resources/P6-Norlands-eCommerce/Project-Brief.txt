@@ -1,0 +1,7 @@
+Project 6 - Norlands e-Commerce Store (1-2)
+===========================================
+
+Norlands is an online store selling across Europe. Report gross sales, net sales
+(excluding cancelled and returned orders - use CALCULATE), return rate, orders and
+revenue by country/category/product, monthly trend, average order value, shipping
+cost analysis. Rebuilt synthetic dataset (1,500 orders).
